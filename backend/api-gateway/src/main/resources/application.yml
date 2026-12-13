@@ -1,0 +1,47 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: api-gateway
+  cloud:
+    gateway:
+      discovery:
+        locator:
+          enabled: true
+          lower-case-service-id: true
+      globalcors:
+        cors-configurations:
+          '[/**]':
+            allowedOriginPatterns: "*"
+            allowedMethods: "*"
+            allowedHeaders: "*"
+      routes:
+        - id: config-instrument-route
+          uri: lb://config-instrument-service
+          predicates:
+            - Path=/api/instruments/**,/api/config/**
+        - id: market-feed-route
+          uri: lb://market-feed-service
+          predicates:
+            - Path=/api/feed/**
+        - id: orderflow-rest-route
+          uri: lb://orderflow-engine-service
+          predicates:
+            - Path=/api/orderflow/**
+        - id: orderflow-ws-route
+          uri: lb:ws://orderflow-engine-service
+          predicates:
+            - Path=/ws/stream/**
+        - id: alert-signal-route
+          uri: lb://alert-signal-service
+          predicates:
+            - Path=/api/alerts/**
+
+eureka:
+  client:
+    registry-fetch-interval-seconds: 3
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+  instance:
+    prefer-ip-address: true

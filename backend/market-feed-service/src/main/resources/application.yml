@@ -1,0 +1,18 @@
+server:
+  port: 8085
+
+spring:
+  application:
+    name: market-feed-service
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+  instance:
+    prefer-ip-address: true
+
+dhan:
+  mode: SIMULATOR
+  standardFeedUrl: "wss://api-feed.dhan.co?version=2"
+  twentyDepthFeedUrl: "wss://depth-api-feed.dhan.co/twentydepth"

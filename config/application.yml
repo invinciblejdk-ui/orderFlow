@@ -1,0 +1,23 @@
+server:
+  port: 8080
+  wsPath: /ws/stream
+  mobileFrameRateHz: 15
+
+dhan:
+  mode: SIMULATOR # LIVE or SIMULATOR
+  clientId: "${DHAN_CLIENT_ID:}"
+  accessToken: "${DHAN_ACCESS_TOKEN:}"
+  standardFeedUrl: "wss://api-feed.dhan.co?version=2"
+  twentyDepthFeedUrl: "wss://depth-api-feed.dhan.co/twentydepth"
+  reconnectInitialDelayMs: 1000
+  reconnectMaxDelayMs: 30000
+
+engines:
+  whaleThresholdCr: 10.0
+  velocityThresholdCr: 50.0
+  velocityWindowMs: 3000
+  leadLagWindowMs: 1500
+  antiWhipsawCooldownMs: 8000
+  sequentialExpansionTicks: 3
+  liquidityWallMultiplier: 3.0
+  historyBufferMinutes: 120

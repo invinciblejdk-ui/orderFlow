@@ -1,0 +1,43 @@
+# Maven / Java build outputs
+target/
+*.jar
+!mobile/android/gradle/wrapper/gradle-wrapper.jar
+*.war
+*.ear
+*.class
+hs_err_pid*
+
+# IDE / OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# Logs & runtime PIDs
+logs/
+*.log
+*.pids
+
+# React Native / Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Android build outputs
+mobile/android/build/
+mobile/android/app/build/
+mobile/android/.gradle/
+mobile/android/app/.cxx/
+*.apk
+*.aab
+local.properties
+
+# iOS build outputs
+mobile/ios/Pods/
+mobile/ios/build/
+mobile/ios/*.xcworkspace/xcuserdata/
+mobile/ios/*.xcodeproj/xcuserdata/
+
+# Distribution archives
+dist/
+*.zip

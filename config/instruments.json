@@ -1,0 +1,72 @@
+[
+  {
+    "symbol": "NIFTY",
+    "displayName": "NIFTY 50",
+    "exchangeSegment": "NSE_FNO",
+    "spotSegment": "IDX_I",
+    "spotSecurityId": "13",
+    "maxDepthLevels": 20,
+    "lotSize": 75,
+    "tickSize": 0.05
+  },
+  {
+    "symbol": "BANKNIFTY",
+    "displayName": "BANK NIFTY",
+    "exchangeSegment": "NSE_FNO",
+    "spotSegment": "IDX_I",
+    "spotSecurityId": "25",
+    "maxDepthLevels": 20,
+    "lotSize": 30,
+    "tickSize": 0.05
+  },
+  {
+    "symbol": "FINNIFTY",
+    "displayName": "FIN NIFTY",
+    "exchangeSegment": "NSE_FNO",
+    "spotSegment": "IDX_I",
+    "spotSecurityId": "27",
+    "maxDepthLevels": 20,
+    "lotSize": 65,
+    "tickSize": 0.05
+  },
+  {
+    "symbol": "SENSEX",
+    "displayName": "BSE SENSEX",
+    "exchangeSegment": "BSE_FNO",
+    "spotSegment": "IDX_I",
+    "spotSecurityId": "51",
+    "maxDepthLevels": 5,
+    "lotSize": 20,
+    "tickSize": 0.05
+  },
+  {
+    "symbol": "BANKEX",
+    "displayName": "BSE BANKEX",
+    "exchangeSegment": "BSE_FNO",
+    "spotSegment": "IDX_I",
+    "spotSecurityId": "69",
+    "maxDepthLevels": 5,
+    "lotSize": 30,
+    "tickSize": 0.05
+  },
+  {
+    "symbol": "CRUDEOIL",
+    "displayName": "MCX CRUDE OIL",
+    "exchangeSegment": "MCX_COMM",
+    "spotSegment": "MCX_COMM",
+    "spotSecurityId": "",
+    "maxDepthLevels": 5,
+    "lotSize": 100,
+    "tickSize": 1.0
+  },
+  {
+    "symbol": "NATURALGAS",
+    "displayName": "MCX NATURAL GAS",
+    "exchangeSegment": "MCX_COMM",
+    "spotSegment": "MCX_COMM",
+    "spotSecurityId": "",
+    "maxDepthLevels": 5,
+    "lotSize": 1250,
+    "tickSize": 0.10
+  }
+]
